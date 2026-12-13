@@ -1,0 +1,15 @@
+venv/
+.venv/
+nenv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+
+# Generated files and local diagnostics
+project_inputs.zip
+code.zip
+chat_transcript.zip
+case_diagnostics.txt
+inspection_results.txt
